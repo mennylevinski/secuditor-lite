@@ -267,6 +267,7 @@ See the following files for details:
 - **Website:** [secuditor.com](https://secuditor.com/)
 - **Contact:** info@secuditor.com
 - **GitHub:** [github.com/secuditor](https://github.com/secuditor)
+- **PyPI:** [pypi.org/project/secuditor/](https://pypi.org/project/secuditor/)
 
 ---
 <br>
