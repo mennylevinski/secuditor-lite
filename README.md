@@ -103,6 +103,9 @@ Switch between them directly from the toolbar.
 ### Screenshots & Reports
 
 - [Summary Report](img/secuditor-summary-report.png)
+- [Endpoint Security](img/secuditor-endpoint-security.png)
+- [Credential Integrity](img/secuditor-credentials-integrity.png)
+- [SSL/TLS Interception](img/secuditor-ssl-interception.png)
 - [Traffic Flow Monitor](img/secuditor-traffic-flow.png)
 - [Wi-Fi Security Analyzer](img/secuditor-wifi-analyzer.png)
 - [LAN Discovery & Port Scanner](img/secuditor-lan-discovery.png)
